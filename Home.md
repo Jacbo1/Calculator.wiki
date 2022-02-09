@@ -7,6 +7,7 @@
 **Vectors** are entered as `<x,y,z>`. Expressions can be used inside them and almost all operations and functions work on both numbers and vectors.  
 **Trigonometry functions** work in **degrees** instead of radians.
 By default, numbers are rounded to 10 decimal places for the final answer and put into scientific notation if they have at least 6 0s after the decimal place (less than 0.000001) or greater than 1000000000000000.
+Assigning to a variable on the last line will cause the final answer to not be rounded and won't be displayed in scientific notation. The answer will be displayed up to 100 decimal places.
 
 # Operators
 * + addition
