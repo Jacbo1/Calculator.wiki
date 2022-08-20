@@ -11,9 +11,9 @@ By default, numbers are rounded to 10 decimal places for the final answer and pu
 Assigning to a variable on the last line will cause the final answer to not be rounded and won't be displayed in scientific notation. The answer will be displayed up to 100 decimal places.
 
 # Operators
-* + addition
-* - subtraction
-* * multiplication
+* \+ addition
+* \- subtraction
+* \* multiplication
 * / division
 * ^ power
 * % mod
