@@ -1,7 +1,7 @@
 # Basics
 **;** can be put at the start of a line to comment it out and make it not run.  
 **Variable names will overwrite existing keywords for constants or functions.**  
-**Numbers can be input** as normal decimal numbers or in the form of `12.34E-3` which is the same as `12.34 * 10^-3`.  
+**Numbers can be input** as normal decimal numbers or in the form of `12.34E-3` which is the same as `12.34 * 10^-3`. **Binary** is accepted as `0b101` and **hexadecimal** is accepted as `0xABC123` and is case-insensitive.  
 **Implied multiplication** groups terms. `2x` is the same as `2*x` and `1/2x` is the same as `1/(2*x)`. This does not apply to exponents where `2x^2` is equal to `2*x^2`.  
 **Variables** can be assigned with `abc=123+456`. Variables can also be reassigned.  
 **Each line** is a separate input. They can be an expression or a variable assignment to an expression/number.  
