@@ -7,7 +7,7 @@
 **Each line** is a separate input. They can be an expression or a variable assignment to an expression/number.  
 **Vectors** are entered as `<x,y,z>`. Expressions can be used inside them and almost all operations and functions work on both numbers and vectors.  
 **Trigonometry functions** work in **degrees** instead of radians.
-By default, numbers are rounded to 10 decimal places for the final answer and put into scientific notation if they have at least 6 0s after the decimal place (less than 0.000001) or greater than 1000000000000000.
+By default, numbers are rounded to 10 decimal places for the final answer and put into scientific notation if they have at least 6 0s after the decimal place (less than 0.000001) or greater than 1,000,000,000,000,000.
 Assigning to a variable on the last line will cause the final answer to not be rounded and won't be displayed in scientific notation. The answer will be displayed up to 100 decimal places.
 
 # Operators
@@ -52,6 +52,13 @@ There are 2 types of functions: ones that require parentheses and ones that don'
 * **sign** - Gets an integer corresponding to the sign of a number or vector. Returns 0 if the number is 0, 1 if it is positive, and -1 if it is negative. If used on a vector, it will return the vector equivalent of using this on each component. `sign(-123)` returns -1. `sign(<123,0,-123>)` returns `<1,0,-1>`. Does not require parentheses.
 * **sqrt** - Gets the square root of a number or vector. Does not require parentheses.
 * **sigfig4** - Returns a number or vector using 4 significant figures.
+
+## Binary
+* **band(...)** - Performs bitwise AND on all inputs.
+* **bor(...)** - Performs bitwise OR on all inputs.
+* **bxor(...)** - Performs bitwise XOR on all inputs.
+* **bnot(x, bits?)** - Performs bitwise NOT. If `bits` is not provided, it will essentially trim all leading 0s from the left and the result may have less bits than before.
+* **bshift(x, shift)** - Shifts the bits left or right with left being positive `shift` and right being negative `shift`.
 
 # Summation and product/pi notation
 Summation and product notation have special features. The first input is a variable to use that will increment by 1 starting at the lower bound and ending at the upper bound inclusive. The expression will be calculated each time. After each iteration, `a(n)` (a0, a1, ...) will be stored to the **function's** variables (it will not modify the entire input's variables). Initial values can be defined before computing the summation by putting them on lines above it. These variables can be access within the summation's/product notation's expression using `a_expression` where `expression` should result in an integer (it will be cast to an integer which floors the value if positive and ceils the value if negative). For example if `expression` results in 1, the variable `a1` will be used. This works with any variable name but only `a` will be stored by the function.
