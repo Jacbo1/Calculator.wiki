@@ -51,7 +51,7 @@ There are 2 types of functions: ones that require parentheses and ones that don'
 * **abs** - Gets the absolute value of a number or vector. Does not require parentheses. `abs(-1.5)` returns 1.5.
 * **sign** - Gets an integer corresponding to the sign of a number or vector. Returns 0 if the number is 0, 1 if it is positive, and -1 if it is negative. If used on a vector, it will return the vector equivalent of using this on each component. `sign(-123)` returns -1. `sign(<123,0,-123>)` returns `<1,0,-1>`. Does not require parentheses.
 * **sqrt** - Gets the square root of a number or vector. Does not require parentheses.
-* **sigfig4** - Returns a number or vector using 4 significant figures.
+* **avg** - Averages any amount of numbers or vectors together.
 
 ## Binary
 * **band(...)** - Performs bitwise AND on all inputs.
